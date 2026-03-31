@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bgMain">#F8F9FC</color>
+    <color name="cardWhite">#FFFFFF</color>
+    <color name="titleColor">#1C1B1F</color>
+    <color name="subtitleColor">#6B7280</color>
+    <color name="primaryPurple">#6750A4</color>
+    <color name="softPurple">#EEE8FF</color>
+    <color name="lineColor">#E5E7EB</color>
+    <color name="successGreen">#16A34A</color>
+    <color name="dangerRed">#DC2626</color>
+</resources>
